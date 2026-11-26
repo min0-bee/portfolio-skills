@@ -1,0 +1,111 @@
+{
+  "name": "sample_en",
+  "lang": "en",
+  "pages": [
+    {"id": "cover", "type": "cover", "eyebrow": "OPERATIONS PRODUCT PORTFOLIO · SAMPLE",
+     "title": "I redesign how field teams move,<br><em>one experiment at a time</em>",
+     "name": "Jordan Park (fictional)", "contacts": ["jordan@example.com"]},
+
+    {"id": "toc", "type": "toc_row", "title": "Contents",
+     "items": [
+       {"no": "01", "name": "SwapRoute", "kind": "Battery-swap tool for e-scooter field staff", "line": "Dead scooters now get picked up in about half the time", "pages": "{d1} – {p1_screen}"},
+       {"no": "02", "name": "ShelfNotice", "kind": "Reservation alerts for a city library", "line": "A reminder test cut uncollected holds by a third", "pages": "{d2} – {p2_verify}"},
+       {"no": "+", "name": "Packing list app", "kind": "Side project built with AI", "line": "A small tool I use before every trip", "pages": "{appendix}"}
+     ]},
+
+    {"id": "d1", "type": "divider", "no": "01", "kind": "Field operations tool for e-scooters", "name": "SwapRoute",
+     "line": "Dead scooters now get picked up in about half the time",
+     "changed_label": "What changed", "did_label": "What I did",
+     "changed": [["Average time a dead scooter sat idle fell from 5.2 to 2.6 hours", "Pilot zone, 4 weeks"],
+                 ["Swap order moved from each worker's habit to one shared priority rule"],
+                 ["The pilot rule was rolled out to all six zones"]],
+     "did": ["Rode along with field staff for three shifts", "Designed the priority rule and ran a pilot", "Specified the route screen for the mobile app", "Tracked idle time daily during the pilot"],
+     "meta": "<b>Role</b> Product planner · Fictional Mobility Co. · 2024.02 – 2024.09 (8 months)"},
+
+    {"id": "p1_ctx", "type": "cards3", "eyebrow": "PROJECT 01 · SwapRoute · Context",
+     "title": "Scooters were dying in busy spots<br>because <em>everyone picked their own route</em>",
+     "lead": "Each worker swapped batteries in whatever order felt closest. Nobody could see which dead scooters were costing rides.",
+     "cards": [
+       {"label": "STEP 1 · What I saw", "title": "Three ride-alongs", "lines": ["Workers chose the <b>nearest</b> scooter, not the most needed", "Dead scooters near stations sat for <b>hours</b>", "The ops center tracked swaps, not <b>idle time</b>"]},
+       {"label": "STEP 2 · What I measured", "title": "Idle time by location", "lines": ["Pulled 30 days of swap logs · p.{p1_map}", "Found that <b>12% of spots</b> held most lost rides"]},
+       {"label": "STEP 3 · The question", "title": "Swap by demand, not distance?", "lines": ["If high-demand spots go first, do <b>lost rides fall</b> without more staff?"]}
+     ],
+     "judge": {"label": "My call", "text": "The team wanted more field staff. I thought the <b>order</b> was the problem, not the headcount, so I tested the order first."}},
+
+    {"id": "p1_map", "type": "structure", "eyebrow": "PROJECT 01 · SwapRoute · Who does what",
+     "title": "Before changing the app,<br>I mapped <em>how a swap really happens</em>",
+     "lead": "Field staff swap, the ops center assigns, and the warehouse charges. Three teams, one battery.",
+     "rows": [
+       {"label": "Field staff", "sub": "on the street", "cells": [{"t": "Pick up", "d": "Charged batteries"}, {"t": "Choose", "d": "Next scooter", "mine": true}, {"t": "Swap", "d": "Battery and check"}, {"t": "Report", "d": "Damage and photos"}]},
+       {"label": "Ops center", "sub": "assigns", "cells": [{"t": "Watch", "d": "Battery levels"}, {"t": "Prioritize", "d": "Which spots first", "mine": true}, {"t": "Reassign", "d": "When someone is short"}, {"t": "Review", "d": "Daily idle time", "mine": true}]},
+       {"label": "Warehouse", "sub": "charges", "cells": [{"t": "Charge", "d": "Overnight batches"}, {"t": "Dispatch", "d": "Stock per van"}, {"t": "Repair", "d": "Faulty units"}, {"t": "Log", "d": "Battery health"}]}
+     ],
+     "note": "Blue outlines mark the steps I redesigned.",
+     "judge": {"label": "My call", "text": "The choice of the next scooter sat with one person and no data. I moved that choice into <b>a rule the ops center owns</b>."}},
+
+    {"id": "p1_pilot", "type": "cards3", "eyebrow": "PROJECT 01 · SwapRoute · Pilot",
+     "title": "I tested the new rule in one zone<br>for <em>four weeks</em> before rolling it out",
+     "lead": "Changing every route at once would have hidden whether the rule worked.",
+     "cards": [
+       {"label": "STEP 1 · Rule", "title": "Demand first, then distance", "lines": ["Score each spot by <b>rides lost per hour</b>", "Break ties by <b>distance</b> from the worker"]},
+       {"label": "STEP 2 · Pilot", "title": "One zone, one control", "lines": ["Pilot zone used the rule, a similar zone <b>did not</b>", "Same staff count in both"]},
+       {"label": "STEP 3 · Result", "title": "Adopted company-wide", "lines": ["Idle time fell from <b>5.2 to 2.6 hours</b> in the pilot", "Control zone barely moved"]}
+     ],
+     "judge": {"label": "My call", "text": "A control zone made the result hard to argue with. That is what <b>got the rule approved</b> for all six zones."}},
+
+    {"id": "p1_screen", "type": "screen", "eyebrow": "PROJECT 01 · SwapRoute · Route screen",
+     "title": "So staff could follow the rule without thinking,<br>the app now shows <em>one ordered list</em>",
+     "lead": "Workers had been reading a raw map of battery levels and deciding on their own.",
+     "image": "assets/mock_screen.jpg", "did_label": "What I did",
+     "did": ["Replaced the raw map with <b>a numbered route</b>", "Tagged each stop as <b>urgent</b> or <b>high demand</b>", "Let the ops center <b>reorder</b> when a zone gets busy"],
+     "stats": [["4 stops", "shown at a time"], ["1 tap", "to confirm a swap"]],
+     "judge": {"label": "My call", "text": "A rule only works if it is easier than habit. I made <b>the next stop the only thing on screen</b>."}},
+
+    {"id": "d2", "type": "divider", "no": "02", "kind": "Reservation alerts for a city library", "name": "ShelfNotice",
+     "line": "A reminder test cut uncollected holds by a third",
+     "changed_label": "What changed", "did_label": "What I did",
+     "changed": [["Uncollected holds fell from 21% to 14%", "Six-week test, two branches"],
+                 ["The library now decides reminder timing from data, not habit", "Weekly hold report"]],
+     "did": ["Defined the events to track", "Designed a two-group reminder test", "Built the weekly report"],
+     "meta": "<b>Role</b> Product planner (contract) · City library project · 2023.06 – 2023.11"},
+
+    {"id": "p2_event", "type": "definition", "eyebrow": "PROJECT 02 · ShelfNotice · Event design",
+     "title": "To see where holds were lost,<br>I defined <em>five events</em>",
+     "lead": "The system only knew when a book was placed on hold and when it went back to the shelf.",
+     "rows": [["Hold placed", "Reader reserves a book", "hold_create"], ["Book ready", "Book reaches the pickup shelf", "hold_ready"], ["Reminder sent", "Message goes out", "reminder_send"], ["Reminder opened", "Reader opens the message", "reminder_open"], ["Picked up", "Reader checks the book out", "hold_pickup"]],
+     "judge": {"label": "My call", "text": "Without the middle three events, a missed pickup looked like a reader problem. With them, it looked like a <b>timing problem</b>."}},
+
+    {"id": "p2_test", "type": "cards3", "eyebrow": "PROJECT 02 · ShelfNotice · Reminder test",
+     "title": "Most missed pickups happened<br>when the reminder <em>arrived at the wrong time</em>",
+     "lead": "I split readers into two groups and changed only when the second reminder went out.",
+     "cards": [
+       {"label": "FINDING", "num": "62%", "title": "Opened, never collected", "lines": ["Readers saw the message but forgot by the deadline"], "end": false},
+       {"label": "GROUP A", "num": "Day 1", "title": "One reminder", "lines": ["The current setup, when the book is ready"], "end": false},
+       {"label": "GROUP B", "num": "Day 1 + 5", "title": "Second nudge", "lines": ["One more message two days before the deadline"], "end": true}
+     ],
+     "judge": {"label": "My call", "text": "Sending more messages to everyone would annoy readers. I tested <b>one well-timed nudge</b> instead."}},
+
+    {"id": "p2_verify", "type": "verify", "eyebrow": "PROJECT 02 · ShelfNotice · Result",
+     "title": "After six weeks, the second nudge<br>cut <em>uncollected holds by a third</em>",
+     "lead": "Both branches ran the test at the same time with similar reader mixes.",
+     "labels": ["BEFORE", "What changed", "AFTER"],
+     "before": ["Holds expired uncollected", "Shelf space blocked", "Next reader waited longer"],
+     "changes": [["Timing", "Second reminder on day 5", "Two days before the deadline"], ["Message", "Shorter text", "Book title and deadline only"], ["Report", "Weekly hold report", "Staff see expiries by branch"]],
+     "after": [["Uncollected holds", "21% to", "14%"], ["Wait for next reader", "9 days to", "6 days"]],
+     "judge": {"label": "My call", "text": "The test changed one thing at a time, so the library could <b>keep the nudge with confidence</b>."}},
+
+    {"id": "closing", "type": "closing", "eyebrow": "WHAT I BRING",
+     "title": "I'll find the step that slows a team down<br>and <em>test a better one</em>",
+     "ways_label": "How I<br>work",
+     "axes": [{"title": "See the real workflow", "lines": ["Ride along, sit in, and map who decides what before touching screens", "Turn the hidden decision into a rule a team can own"]},
+              {"title": "Test before rolling out", "lines": ["Change one thing, keep a control, and decide with numbers", "Leave a report so the team can keep measuring after I leave"]}],
+     "ways": [["Go to the field", "Watch the work before designing it"], ["Change one thing", "Keep tests small and clear"], ["Make it easy", "A rule should be easier than habit"]]},
+
+    {"id": "appendix", "type": "appendix", "eyebrow": "APPENDIX · Side project",
+     "title": "When I need a tool, <em>I build it</em>",
+     "image": "assets/mock_app.jpg",
+     "desc": "A packing checklist that adds items for the weather and things I forgot last time, planned and built with AI.",
+     "link_title": "Read the case study", "url": "https://example.com/case-study",
+     "note": "Needs, mockups, build, and what I fixed while using it, on one page."}
+  ]
+}
