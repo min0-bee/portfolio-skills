@@ -17,6 +17,16 @@ The skill files are written in Korean. Claude reads them fine and can produce de
 
 ![Sample preview](samples/sample_en_preview.png)
 
+## Sample (English)
+
+A 13-page sample for a fictional person. See every page in [samples/README.md](samples/README.md) or the PDF at [samples/sample_en.pdf](samples/sample_en.pdf).
+
+| Divider | Context | Structure |
+|---|---|---|
+| ![](samples/pages/03.jpg) | ![](samples/pages/04.jpg) | ![](samples/pages/05.jpg) |
+| **Decision** | **Screen** | **Result** |
+| ![](samples/pages/06.jpg) | ![](samples/pages/07.jpg) | ![](samples/pages/11.jpg) |
+
 ## What's inside
 
 | Path | What it is |
@@ -24,7 +34,7 @@ The skill files are written in Korean. Claude reads them fine and can produce de
 | `skills/portfolio-deck-html/` | Portfolio deck skill: 11 page types, three rule tiers, UI tokens, auto-fit, real-size review |
 | `skills/application-doc-loop/` | Application loop skill: job post → pick experiences → edit table → apply → review → publish, repeated until done |
 | `templates/build_deck.py` | Build script: content JSON in, one HTML per page out, merged into a PDF |
-| `samples/` | An English sample deck for a fictional person (content JSON, PDF, preview) |
+| `samples/` | An English sample deck for a fictional person (content JSON, PDF, page images) |
 | `examples/prompts.en.md` | Prompt examples for common situations |
 
 The two skills work together. **application-doc-loop** runs the whole application and follows **portfolio-deck-html**'s rules when it builds a deck. Installing both is recommended.

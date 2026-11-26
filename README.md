@@ -15,6 +15,16 @@
 
 ![샘플 미리보기](samples/sample_en_preview.png)
 
+## 샘플 (영어)
+
+가상 인물로 만든 13장짜리 영어 샘플이에요. 전체 장은 [samples/README.md](samples/README.md), PDF는 [samples/sample_en.pdf](samples/sample_en.pdf)에서 볼 수 있어요.
+
+| 간지 | 맥락 | 구조 |
+|---|---|---|
+| ![](samples/pages/03.jpg) | ![](samples/pages/04.jpg) | ![](samples/pages/05.jpg) |
+| **판단 과정** | **화면 설계** | **검증·성과** |
+| ![](samples/pages/06.jpg) | ![](samples/pages/07.jpg) | ![](samples/pages/11.jpg) |
+
 ## 들어 있는 것
 
 | 경로 | 설명 |
@@ -22,7 +32,7 @@
 | `skills/portfolio-deck-html/` | 포트폴리오 장표 스킬. 페이지 유형 11개, 규칙 3단계, UI 토큰, 자동 맞춤, 실제 크기 검수 |
 | `skills/application-doc-loop/` | 지원 서류 루프 스킬. 공고 분석 → 경험 고르기 → 윤문 표 → 반영 → 검수 → 게시를 반복 |
 | `templates/build_deck.py` | 내용 JSON을 넣으면 장마다 HTML을 만들고 PDF로 묶는 빌드 스크립트 |
-| `samples/` | 가상 인물의 영어 샘플 덱 (내용 JSON, PDF, 미리보기) |
+| `samples/` | 가상 인물의 영어 샘플 덱 (내용 JSON, PDF, 장별 이미지) |
 | `examples/prompts.md` | 상황별 프롬프트 예시 |
 
 두 스킬은 이어져 있습니다. **application-doc-loop**가 지원 서류 전체를 맡고, 포트폴리오 장표 단계에서는 **portfolio-deck-html**의 규칙을 따릅니다. 둘 다 받는 것을 권합니다.
